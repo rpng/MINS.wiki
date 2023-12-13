@@ -1,1 +1,0 @@
-Detailed introduction of options used in MINS
